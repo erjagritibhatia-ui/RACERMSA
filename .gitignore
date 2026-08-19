@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.venv/
+runs/
+results/
+figures/
+best.pt
+data/MOSI/
+data/MOSEI/
+*.npz
+!records/*.npz
+.DS_Store

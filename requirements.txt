@@ -1,0 +1,19 @@
+# Pinned versions.  The descriptor-extraction pipeline of Section 5.2 depends on
+# exact versions, so they are fixed rather than bounded.
+torch==2.2.1
+torchaudio==2.2.1
+transformers==4.38.2
+numpy==1.26.4
+scipy==1.12.0
+scikit-learn==1.4.1.post1
+pandas==2.2.1
+pyyaml==6.0.1
+matplotlib==3.8.3
+tqdm==4.66.2
+
+# descriptor extraction (scripts/extract_descriptors.py)
+openai-whisper==20231117
+librosa==0.10.1
+soundfile==0.12.1
+mediapipe==0.10.9
+opencv-python==4.9.0.80
